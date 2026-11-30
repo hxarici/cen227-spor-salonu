@@ -21,6 +21,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .primary-nav{display:flex;gap:32px;align-items:center;font-size:13px;font-weight:700}
 .primary-nav a{color:#bbc0c9;transition:color .2s}
 .primary-nav a.active,.primary-nav a:hover{color:var(--accent)}
+.primary-nav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .3em; }
 .primary-nav .nav-cta{padding:13px 19px;border-radius:7px;background:var(--accent);color:#15171a}
 .primary-nav .nav-cta:hover,.primary-nav .nav-cta.active{color:#15171a;background:#e7ff9f}
 .menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:7px;color:var(--ink);padding:8px 11px}
