@@ -3,6 +3,12 @@
 (function initCourses() {
   const grid = $('#course-grid'), search = $('#course-search'), level = $('#level-filter');
   if (!grid || !search || !level) return;
+  const levels = new Set(data.courses.map(course => course.level));
+  for (const value of levels) {
+    const label = value === 'Tüm seviyeler' ? 'Her seviyeye uygun' : value;
+    level.add(new Option(label, value));
+  }
+
   const render = () => {
     const term = search.value.trim().toLocaleLowerCase('tr-TR');
     const visible = data.courses.filter(course => {
