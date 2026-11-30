@@ -70,7 +70,12 @@ window.GYM_DATA = {
       "experience": 7,
       "specialty": "Kuvvet & kondisyon",
       "bio": "Antrenman planlarını farklı deneyim seviyelerine uyarlamayı ve güvenli teknik öğretimini önceliklendirir.",
-      "image": "assets/images/fitness.webp"
+      "image": "assets/images/fitness.webp",
+      "tags": ["Kuvvet", "Kondisyon", "Teknik düzeltme"],
+      "certificates": ["ACE Kişisel Antrenör Sertifikası", "Fonksiyonel Antrenman Eğitmenliği", "İlk Yardım Sertifikası"],
+      "quote": "Doğru teknik, ağır kilodan önce gelir.",
+      "contact": {"email": "ahmet.yilmaz@pulsefit.example", "instagram": "pulsefit.ahmet.yilmaz"},
+      "reviews": [{"name": "Burak T.", "rating": 5, "text": "Programımı seviyeme göre ayarladı, iki ayda belirgin fark gördüm."}, {"name": "Selin K.", "rating": 5, "text": "Teknik konusunda çok titiz, sakatlanma korkum kalmadı."}, {"name": "Emre D.", "rating": 4, "text": "Dersler yoğun ama çok verimli."}]
     },
     {
       "id": "zeynep",
@@ -79,7 +84,12 @@ window.GYM_DATA = {
       "experience": 5,
       "specialty": "Postür & esneklik",
       "bio": "Duruş, nefes ve kontrollü hareket üzerine odaklanan grup dersleri yürütür.",
-      "image": "assets/images/pilates.webp"
+      "image": "assets/images/pilates.webp",
+      "tags": ["Postür", "Core", "Esneklik"],
+      "certificates": ["Mat Pilates Eğitmenliği (2. Kademe)", "Reformer Pilates Sertifikası", "İlk Yardım Sertifikası"],
+      "quote": "Küçük ve kontrollü hareketler büyük farklar yaratır.",
+      "contact": {"email": "zeynep.kaya@pulsefit.example", "instagram": "pulsefit.zeynep.kaya"},
+      "reviews": [{"name": "Merve A.", "rating": 5, "text": "Bel ağrılarım azaldı, duruşum düzeldi."}, {"name": "Gizem Y.", "rating": 4, "text": "Sakin ve açıklayıcı anlatıyor, başlangıç için ideal."}]
     },
     {
       "id": "ayse",
@@ -88,7 +98,12 @@ window.GYM_DATA = {
       "experience": 6,
       "specialty": "Yoga & nefes",
       "bio": "Nefes farkındalığı ile hareketi bir araya getiren başlangıç dostu dersler hazırlar.",
-      "image": "assets/images/yoga.webp"
+      "image": "assets/images/yoga.webp",
+      "tags": ["Hatha Yoga", "Nefes", "Esneme"],
+      "certificates": ["200 Saat Yoga Eğitmenliği (RYT-200)", "Nefes ve Meditasyon Atölyesi", "İlk Yardım Sertifikası"],
+      "quote": "Nefesini fark ettiğinde hareketin de değişir.",
+      "contact": {"email": "ayse.demir@pulsefit.example", "instagram": "pulsefit.ayse.demir"},
+      "reviews": [{"name": "Ece S.", "rating": 5, "text": "İlk kez yoga yaptım ve kendimi hiç yabancı hissetmedim."}, {"name": "Kerem B.", "rating": 5, "text": "Nefes çalışmaları stresimi gerçekten azalttı."}, {"name": "Derya M.", "rating": 4, "text": "Pazar dersi haftanın en sevdiğim saati."}]
     },
     {
       "id": "mert",
@@ -97,7 +112,12 @@ window.GYM_DATA = {
       "experience": 8,
       "specialty": "Boks tekniği",
       "bio": "Temel teknik, koordinasyon ve kondisyonu birlikte geliştiren antrenmanlar planlar.",
-      "image": "assets/images/boks.webp"
+      "image": "assets/images/boks.webp",
+      "tags": ["Teknik", "Koordinasyon", "Çeviklik"],
+      "certificates": ["Boks Antrenörlüğü 2. Kademe", "Kondisyon Antrenörlüğü", "İlk Yardım Sertifikası"],
+      "quote": "Ritmini bul, gerisi tekrar ile gelir.",
+      "contact": {"email": "mert.sahin@pulsefit.example", "instagram": "pulsefit.mert.sahin"},
+      "reviews": [{"name": "Onur Ç.", "rating": 5, "text": "Kondisyonum çok arttı, teknikleri sabırla gösteriyor."}, {"name": "Aslı E.", "rating": 4, "text": "Tempolu ama motive edici bir ders."}]
     },
     {
       "id": "elif",
@@ -106,7 +126,12 @@ window.GYM_DATA = {
       "experience": 4,
       "specialty": "Dans & kardiyo",
       "bio": "Eğlenceli ve enerjik koreografilerle katılımcıların hareket etmesini teşvik eder.",
-      "image": "assets/images/zumba.webp"
+      "image": "assets/images/zumba.webp",
+      "tags": ["Dans", "Kardiyo", "Ritim"],
+      "certificates": ["Zumba Fitness Lisanslı Eğitmen", "Grup Egzersizi Eğitmenliği", "İlk Yardım Sertifikası"],
+      "quote": "Spor eğlenceli olduğunda kalıcı olur.",
+      "contact": {"email": "elif.arslan@pulsefit.example", "instagram": "pulsefit.elif.arslan"},
+      "reviews": [{"name": "Nazlı G.", "rating": 5, "text": "Spor yaptığımı unutuyorum, çok eğlenceli!"}, {"name": "Hande P.", "rating": 5, "text": "Enerjisi bulaşıcı, her hafta sabırsızlıkla bekliyorum."}]
     },
     {
       "id": "can",
@@ -115,7 +140,12 @@ window.GYM_DATA = {
       "experience": 5,
       "specialty": "Bisiklet & dayanıklılık",
       "bio": "Ritimli interval seanslarıyla kondisyon ve tempo yönetimini çalıştırır.",
-      "image": "assets/images/spinning.webp"
+      "image": "assets/images/spinning.webp",
+      "tags": ["Interval", "Dayanıklılık", "Tempo"],
+      "certificates": ["Indoor Cycling Eğitmenliği", "Kalp Atım Hızıyla Antrenman Atölyesi", "İlk Yardım Sertifikası"],
+      "quote": "Her pedal bir öncekinden daha güçlü.",
+      "contact": {"email": "can.ozturk@pulsefit.example", "instagram": "pulsefit.can.ozturk"},
+      "reviews": [{"name": "Tolga R.", "rating": 4, "text": "Zorlayıcı ama her ders kendimi daha iyi hissediyorum."}, {"name": "İrem F.", "rating": 5, "text": "Müzik seçimi ve tempo yönetimi harika."}]
     }
   ],
   "days": [

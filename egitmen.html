@@ -34,18 +34,19 @@
         <div class="container">
           <h1>İŞİNİN UZMANI <em>EĞİTMENLER.</em>
           </h1>
-          <p>Seçtiğin branşın eğitmenini tanı, uzmanlık alanlarını incele.</p>
+          <p>Seçtiğin branşın eğitmenini tanı, sertifikalarını ve ders saatlerini incele, ücretsiz deneme dersini ayır.</p>
         </div>
       </section>
       <section class="section container">
         <div class="detail-layout">
           <aside class="side-panel">
-            <h2>BRANŞ SEÇ</h2>
-            <p>Bir branş seçerek eğitmen profilini görüntüle.</p>
-            <div id="trainer-selector" class="trainer-selector" aria-label="Branşlar"></div>
+            <h2>EĞİTMEN SEÇ</h2>
+            <p id="trainer-selector-hint">Bir eğitmen seçerek profilini, sertifikalarını ve haftalık seanslarını görüntüle. Listede ok tuşlarıyla gezinebilirsin.</p>
+            <div id="trainer-selector" class="trainer-selector" role="group" aria-label="Eğitmenler" aria-describedby="trainer-selector-hint"></div>
             <a class="back-link" href="dersler.html#branslar">Dersler listesine dön</a>
           </aside>
-          <div id="trainer-detail" class="trainer-profile" aria-live="polite"></div>
+          <article id="trainer-detail" class="trainer-profile" aria-labelledby="trainer-name"></article>
+          <p id="trainer-announcer" class="sr-only" role="status" aria-live="polite"></p>
         </div>
       </section>
       <section class="container mini-link-bar">

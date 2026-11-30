@@ -229,3 +229,92 @@ select option { background:white; }
   .form-card, .trainer-profile, .side-panel, .detail-layout > *, .hero-grid > * { min-width:0; }
 
 }
+
+/* ---------- Eğitmen Profili (egitmen.html) ---------- */
+.trainer-selector .trainer-pick{display:flex;align-items:center;gap:12px;padding:8px 10px;transition:border-color .15s,background .15s}
+.trainer-selector .trainer-pick:hover{border-color:#8eaa59}
+.trainer-pick-photo{width:42px;height:42px;border-radius:6px;object-fit:cover;flex:none}
+.trainer-pick-text{display:grid;line-height:1.25;min-width:0}
+.trainer-pick-text strong{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trainer-pick-text small{font-size:11px;color:var(--muted);font-weight:600}
+.trainer-selector .trainer-pick.selected small{color:#3a4927}
+.profile-top{align-items:flex-start}
+.profile-photo{position:relative;flex:none}
+.profile-badge{position:absolute;left:10px;bottom:10px;background:var(--accent);color:#121418;font:800 15px var(--display);letter-spacing:.06em;padding:4px 9px;border-radius:5px}
+.profile-summary{min-width:0}
+.profile-role{margin-bottom:14px}
+.profile-tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 16px}
+.profile-tags li{border:1px solid var(--line);background:var(--surface2);border-radius:999px;padding:4px 12px;font-size:12px;font-weight:700}
+.profile-quote{margin:0;border-left:3px solid var(--accent);padding:4px 0 4px 14px;color:#d6d9e0;font-style:italic;font-size:15px}
+.profile-stats{grid-template-columns:repeat(4,1fr)}
+.profile-body{display:grid;grid-template-columns:1fr 1fr;gap:6px 32px}
+.profile-block{min-width:0}
+.profile-block:first-child,.profile-block:nth-child(n+4){grid-column:1/-1}
+.profile-body p{margin-bottom:8px}
+.cert-list{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:8px}
+.cert-list li{position:relative;padding-left:26px;color:#d6d9e0;font-size:14px}
+.cert-list li:before{content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:800}
+.branch-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.branch-chip{background:var(--surface2);border:1px solid var(--line);border-radius:6px;padding:7px 12px;font-size:13px;font-weight:700}
+.session-cards{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.session-card{position:relative;display:grid;gap:3px;padding:16px;border:1px solid var(--line);border-radius:8px;background:var(--surface2)}
+.session-card.is-next{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+.session-day{font-size:11px;letter-spacing:.14em;color:var(--accent);font-weight:800;text-transform:uppercase}
+.session-time{font:800 24px/1.1 var(--display);white-space:nowrap}
+.session-info{font-size:12px;color:var(--muted)}
+.session-next{justify-self:start;margin-top:6px;background:var(--accent);color:#121418;font-size:10px;letter-spacing:.12em;font-weight:800;padding:3px 8px;border-radius:4px}
+.trial-box{margin-top:18px;padding:24px;border:1px solid var(--line);border-radius:10px;background:#15181e}
+.trial-box h3{margin-top:0}
+.trial-form{margin-top:14px}
+.trial-form .button{width:100%}
+.profile-empty{display:grid;justify-items:start;gap:4px}
+.profile-empty h2{font-size:clamp(44px,5vw,64px);margin:10px 0}
+.profile-empty p{color:var(--muted);max-width:480px}
+
+@media(max-width:950px){
+  .profile-stats{grid-template-columns:repeat(2,1fr)}
+  .profile-body{grid-template-columns:1fr}
+}
+@media(max-width:700px){
+  .trainer-selector{grid-template-columns:1fr 1fr}
+  .trainer-pick-photo{width:34px;height:34px}
+  .profile-photo{width:100%}
+  .profile-avatar{height:220px}
+  .trial-box{padding:18px}
+}
+@media(max-width:380px){
+  .trainer-selector{grid-template-columns:1fr}
+}
+
+/* Eğitmen profili: puan, iletişim, yorumlar, seans bağlantısı */
+.profile-rating{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;font-size:13px;color:var(--muted)}
+.profile-rating strong{color:var(--ink);font-size:15px}
+.profile-rating:hover span:last-child{color:var(--accent);text-decoration:underline}
+.stars{display:inline-flex;gap:1px;line-height:1}
+.star{color:#4a505c;font-size:15px}
+.star.is-on{color:var(--accent)}
+.profile-contact{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.session-card{padding:0}
+.session-link{display:grid;gap:3px;padding:16px;height:100%;border-radius:8px;transition:background .15s}
+.session-link:hover{background:#2c313b}
+.session-go{margin-top:6px;font-size:11px;font-weight:800;color:var(--accent)}
+.session-card:not(:hover) .session-go{opacity:.75}
+.review-summary{display:flex;align-items:center;gap:12px;margin:6px 0 14px;color:var(--muted);font-size:13px}
+.review-score{font:800 44px/1 var(--display);color:var(--ink)}
+.review-summary .star{font-size:19px}
+.review-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.review-card{padding:16px;border:1px solid var(--line);border-radius:8px;background:var(--surface2)}
+.review-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px;font-size:14px}
+.review-card p{margin:0;font-size:14px;line-height:1.6}
+.review-mine{display:block;margin-top:8px;color:var(--accent);font-size:11px}
+#trainer-reviews:focus{outline:none}
+#trainer-reviews:focus-visible{outline:3px solid var(--accent);outline-offset:6px;border-radius:6px}
+.review-form{margin-top:18px;padding:20px;border:1px dashed var(--line);border-radius:10px}
+.review-form h4{margin:0 0 10px;font-size:15px}
+.star-input{border:0;padding:0;margin:0 0 2px;display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:4px;flex-wrap:wrap}
+.star-input legend{width:100%;font-size:12px;font-weight:800;margin-bottom:6px;float:left}
+.star-input input{position:absolute;opacity:0;width:1px;height:1px}
+.star-input label{font-size:30px;line-height:1;color:#4a505c;cursor:pointer;padding:2px;border-radius:4px}
+.star-input label:hover,.star-input label:hover~label,.star-input input:checked~label{color:var(--accent)}
+.star-input input:focus-visible+label{outline:3px solid var(--accent);outline-offset:2px}
+.review-form .button{width:100%}
