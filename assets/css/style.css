@@ -214,7 +214,7 @@ tr:hover td{background:#ffffff05}
 
 .hero-photo img { display:block; width:100%; height:clamp(250px,32vw,430px); object-fit:cover; border-radius:10px; }
 
-.course-photo { width:100%; aspect-ratio:2/1; display:block; object-fit:cover; }
+.course-photo { width:100%; height:auto; aspect-ratio:auto 4/3; display:block; }
 
 .profile-avatar { object-fit:cover; object-position:center; }
 
