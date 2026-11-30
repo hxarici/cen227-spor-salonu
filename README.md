@@ -37,11 +37,9 @@ Form uygulama verisi saklamaz veya göndermez. Demo sırasında örnek kişisel 
 | Sayfa | Dosya | Geliştirme sorumlusu |
 |---|---|---|
 | Dersler ve Branşlar | [dersler.html](dersler.html) | Hasan Arıcı |
-| Eğitmen Profili | [egitmen.html](egitmen.html) | Hasan Arıcı ve Yaşar Aslantaş (ortak) |
+| Eğitmen Profili | [egitmen.html](egitmen.html) | Şükrü Yeniçıktı |
 | Üyelik Başvuru Formu | [uyelik.html](uyelik.html) | Yaşar Aslantaş |
 | Haftalık Ders Programı | [program.html](program.html) | Furkan Selim Gönc |
-
-Ekip, Eğitmen Profili sayfasındaki nihai görev paylaşımını birlikte kesinleştirecektir.
 
 **Şükrü Yeniçıktı** dört sayfanın entegrasyonunu ve sunum hazırlığını koordine eder. Sunumda Yaşar'ın geliştirdiği üyelik formunu Şükrü anlatır.
 

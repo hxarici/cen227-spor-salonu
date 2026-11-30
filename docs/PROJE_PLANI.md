@@ -10,8 +10,8 @@
 | 4. Entegrasyon | Her karttan doğru profile, oradan aynı branşın formuna ve programına geçildiğini doğrula. |
 | 5. Test | Geçersiz kimlik, boş sonuç, hatalı form, veri eşleşmesi ve dar ekran senaryolarını uygula. |
 | 6. Dokümantasyon | Çalıştırma, görev sahipliği ve test adımlarını ekipçe yeniden uygulanabilir biçimde yaz. |
-| 7. Teslim | Nihai profil sorumlusunu belirle, sunum provası yap, GitHub bağlantısını teslim et. |
+| 7. Teslim | Sunum provası yap, GitHub bağlantısını teslim et. |
 
 ## Prova akışı
 
-Hasan başlangıç seviyesini ve Yoga'yı seçer. Profil üzerinden Ayşe Demir'in seansları incelenir. Şükrü formdaki hazır branşı, hatalı girişleri ve başarılı demo onayını gösterir. Furkan programda Yoga'nın günlerini ve salonunu gösterir. Yaşar form doğrulamasının teknik ayrıntılarını açıklar.
+Hasan başlangıç seviyesini ve Yoga'yı seçer. Şükrü, geliştirdiği Eğitmen Profili sayfasında Ayşe Demir'in seanslarını gösterir. Şükrü formdaki hazır branşı, hatalı girişleri ve başarılı demo onayını gösterir. Furkan programda Yoga'nın günlerini ve salonunu gösterir. Yaşar form doğrulamasının teknik ayrıntılarını açıklar.
