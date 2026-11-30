@@ -229,3 +229,14 @@ select option { background:white; }
   .form-card, .trainer-profile, .side-panel, .detail-layout > *, .hero-grid > * { min-width:0; }
 
 }
+
+@media (max-width: 700px) {
+  #branslar .section-top {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  #branslar .section-count {
+    display: block;
+  }
+}
