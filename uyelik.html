@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="PulseFit spor salonuna üyelik başvurusu formu.">
+    <link rel="icon" href="assets/images/pulsefit.png">
+    <title>Üyelik Başvurusu | PulseFit</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/data.js" defer></script>
+    <script src="assets/js/app.js" defer></script>
+    <script src="assets/js/uyelik.js" defer></script>
+  </head>
+  <body data-page="uyelik">
+    <a class="skip-link" href="#main">İçeriğe geç</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="dersler.html">
+          <span class="brand-symbol">P<span class="brand-dot">.</span>
+          </span> PULSE<span>FIT</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">☰ <span>Menü</span>
+        </button>
+        <nav id="primary-nav" class="primary-nav" aria-label="Ana menü">
+          <a href="dersler.html" data-nav="dersler">Dersler</a>
+          <a href="egitmen.html" data-nav="egitmen">Eğitmenler</a>
+          <a href="program.html" data-nav="program">Ders Programı</a>
+          <a class="nav-cta" href="uyelik.html" data-nav="uyelik">Üye Ol ↗</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-banner">
+        <div class="container">
+          <h1>İLK ADIMI <em>AT.</em>
+          </h1>
+          <p>Bilgilerini bırak, antrenman yolculuğun burada başlasın.</p>
+        </div>
+      </section>
+      <section class="section container form-layout">
+        <div class="form-intro">
+          <h2>GÜCÜNÜ<br>
+            <em>KEŞFET.</em>
+          </h2>
+          <p>Bu, ders kapsamında hazırlanmış örnek bir başvuru formudur. Gerçek başvuru gönderimi yapılmaz.</p>
+          <div class="info-card">
+            <strong>NASIL ÇALIŞIR?</strong>
+            <ol>
+              <li>Bilgilerini doldur.</li>
+              <li>İlgilendiğin branşı seç.</li>
+              <li>Formu kontrol ederek gönder.</li>
+            </ol>
+          </div>
+        </div>
+        <div class="form-card">
+          <form id="membership-form" novalidate>
+            <div class="form-card-head">
+              <h2>BAŞVURU FORMU</h2>
+              <p>
+                <span class="required">*</span> işaretli alanlar zorunludur.</p>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="first-name">Ad <span class="required">*</span>
+                </label>
+                <input id="first-name" maxlength="40" autocomplete="given-name" required aria-describedby="first-name-error">
+                <small class="error" data-error-for="first-name" id="first-name-error"></small>
+              </div>
+              <div class="field">
+                <label for="last-name">Soyad <span class="required">*</span>
+                </label>
+                <input id="last-name" maxlength="40" autocomplete="family-name" required aria-describedby="last-name-error">
+                <small class="error" data-error-for="last-name" id="last-name-error"></small>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="email">E-posta <span class="required">*</span>
+                </label>
+                <input type="email" id="email" maxlength="120" autocomplete="email" required placeholder="ornek@mail.com" aria-describedby="email-error">
+                <small class="error" data-error-for="email" id="email-error"></small>
+              </div>
+              <div class="field">
+                <label for="phone">Telefon <span class="required">*</span>
+                </label>
+                <input type="tel" id="phone" maxlength="20" autocomplete="tel" required placeholder="05xx xxx xx xx" aria-describedby="phone-error">
+                <small class="error" data-error-for="phone" id="phone-error"></small>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="branch">İlgilendiğin branş <span class="required">*</span>
+                </label>
+                <select id="branch" required aria-describedby="branch-error">
+                  <option value="">Branş seçiniz</option>
+                </select>
+                <small class="error" data-error-for="branch" id="branch-error"></small>
+              </div>
+              <div class="field">
+                <label for="package">Üyelik tercihi <span class="required">*</span>
+                </label>
+                <select id="package" required aria-describedby="package-error">
+                  <option value="">Paket seçiniz</option>
+                  <option value="Aylık">Aylık</option>
+                  <option value="3 Aylık">3 Aylık</option>
+                  <option value="Yıllık">Yıllık</option>
+                </select>
+                <small class="error" data-error-for="package" id="package-error"></small>
+              </div>
+            </div>
+            <div class="field">
+              <label for="age">Yaş <span class="required">*</span>
+              </label>
+              <input id="age" type="number" min="1" max="120" step="1" required aria-describedby="age-error">
+              <small class="error" data-error-for="age" id="age-error"></small>
+            </div>
+            <div class="field">
+              <label for="note">Ek not <span class="optional">(isteğe bağlı)</span>
+              </label>
+              <textarea id="note" rows="3" maxlength="500" placeholder="Eklemek istediğin bir not var mı?"></textarea>
+            </div>
+            <label class="check-line">
+              <input id="demo-consent" type="checkbox" required aria-describedby="demo-consent-error">
+              <span>Demo başvuru koşullarını kabul ediyorum. <span class="required">*</span>
+              </span>
+            </label>
+            <small class="error" data-error-for="demo-consent" id="demo-consent-error"></small>
+            <button class="button button-primary form-submit" type="submit" disabled>Başvuruyu kontrol et <span>↗</span>
+            </button>
+            <div id="form-status" class="form-status" aria-live="polite" role="status" hidden></div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>© 2026 PulseFit · CEN227 eğitim projesi</span>
+        <span>Demo içerik · Gerçek bir spor salonu değildir.</span>
+      </div>
+    </footer>
+  </body>
+</html>

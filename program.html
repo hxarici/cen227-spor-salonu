@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="PulseFit haftalık ders çizelgesi.">
+    <link rel="icon" href="assets/images/pulsefit.png">
+    <title>Haftalık Ders Programı | PulseFit</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/data.js" defer></script>
+    <script src="assets/js/app.js" defer></script>
+    <script src="assets/js/program.js" defer></script>
+  </head>
+  <body data-page="program">
+    <a class="skip-link" href="#main">İçeriğe geç</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="dersler.html">
+          <span class="brand-symbol">P<span class="brand-dot">.</span>
+          </span> PULSE<span>FIT</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">☰ <span>Menü</span>
+        </button>
+        <nav id="primary-nav" class="primary-nav" aria-label="Ana menü">
+          <a href="dersler.html" data-nav="dersler">Dersler</a>
+          <a href="egitmen.html" data-nav="egitmen">Eğitmenler</a>
+          <a href="program.html" data-nav="program">Ders Programı</a>
+          <a class="nav-cta" href="uyelik.html" data-nav="uyelik">Üye Ol ↗</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-banner">
+        <div class="container">
+          <h1>HAFTALIK <em>PROGRAM.</em>
+          </h1>
+          <p>Hangi gün, hangi saatte, hangi ders var? Programı incele ve kendine uygun zamanı bul.</p>
+        </div>
+      </section>
+      <section class="section container">
+        <div class="section-top">
+          <div>
+            <h2>HAFTANI <em>PLANLA.</em>
+            </h2>
+          </div>
+          <p class="muted">Saatler örnektir; gerçek ders takvimi değildir.</p>
+        </div>
+        <div class="filters">
+          <label class="select-wrap">
+            <span class="sr-only">Güne göre filtrele</span>
+            <select id="day-filter">
+              <option value="all">Tüm günler</option>
+            </select>
+          </label>
+          <label class="select-wrap">
+            <span class="sr-only">Branşa göre filtrele</span>
+            <select id="schedule-branch-filter">
+              <option value="all">Tüm branşlar</option>
+            </select>
+          </label>
+          <button class="button button-outline button-sm" id="reset-filters" type="button">Filtreleri sıfırla</button>
+        </div>
+        <div class="table-shell" role="region" aria-label="Haftalık program" tabindex="0">
+          <table>
+            <caption class="sr-only">Haftalık spor salonu ders programı</caption>
+            <thead>
+              <tr>
+                <th scope="col">GÜN</th>
+                <th scope="col">BAŞLANGIÇ – BİTİŞ</th>
+                <th scope="col">BRANŞ</th>
+                <th scope="col">EĞİTMEN</th>
+                <th scope="col">SALON</th>
+                <th scope="col">DETAY</th>
+              </tr>
+            </thead>
+            <tbody id="schedule-body"></tbody>
+          </table>
+          <p id="schedule-empty" class="empty-state" hidden>Seçilen filtrelere uygun ders bulunamadı.</p>
+        </div>
+        <div class="schedule-hint">
+          <span>✦</span>
+          <div>
+            <strong>Katılmaya hazır mısın?</strong>
+            <p>İstediğin branşı seç, üyelik başvurunu oluştur.</p>
+          </div>
+          <a class="button button-primary button-sm" href="uyelik.html">Üye Ol ↗</a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>© 2026 PulseFit · CEN227 eğitim projesi</span>
+        <span>Demo içerik · Gerçek bir spor salonu değildir.</span>
+      </div>
+    </footer>
+  </body>
+</html>

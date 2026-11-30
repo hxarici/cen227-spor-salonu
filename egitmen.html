@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="PulseFit eğitmenlerini ve uzmanlıklarını tanıyın.">
+    <link rel="icon" href="assets/images/pulsefit.png">
+    <title>Eğitmen Profili | PulseFit</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/data.js" defer></script>
+    <script src="assets/js/app.js" defer></script>
+    <script src="assets/js/egitmen.js" defer></script>
+  </head>
+  <body data-page="egitmen">
+    <a class="skip-link" href="#main">İçeriğe geç</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="dersler.html">
+          <span class="brand-symbol">P<span class="brand-dot">.</span>
+          </span> PULSE<span>FIT</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">☰ <span>Menü</span>
+        </button>
+        <nav id="primary-nav" class="primary-nav" aria-label="Ana menü">
+          <a href="dersler.html" data-nav="dersler">Dersler</a>
+          <a href="egitmen.html" data-nav="egitmen">Eğitmenler</a>
+          <a href="program.html" data-nav="program">Ders Programı</a>
+          <a class="nav-cta" href="uyelik.html" data-nav="uyelik">Üye Ol ↗</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-banner">
+        <div class="container">
+          <h1>İŞİNİN UZMANI <em>EĞİTMENLER.</em>
+          </h1>
+          <p>Seçtiğin branşın eğitmenini tanı, uzmanlık alanlarını incele.</p>
+        </div>
+      </section>
+      <section class="section container">
+        <div class="detail-layout">
+          <aside class="side-panel">
+            <h2>BRANŞ SEÇ</h2>
+            <p>Bir branş seçerek eğitmen profilini görüntüle.</p>
+            <div id="trainer-selector" class="trainer-selector" aria-label="Branşlar"></div>
+            <a class="back-link" href="dersler.html#branslar">Dersler listesine dön</a>
+          </aside>
+          <div id="trainer-detail" class="trainer-profile" aria-live="polite"></div>
+        </div>
+      </section>
+      <section class="container mini-link-bar">
+        <span>Karar vermeden önce ders saatlerine göz at.</span>
+        <a href="program.html">Haftalık programı incele →</a>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>© 2026 PulseFit · CEN227 eğitim projesi</span>
+        <span>Demo içerik · Gerçek bir spor salonu değildir.</span>
+      </div>
+    </footer>
+  </body>
+</html>

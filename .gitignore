@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+*.log
+.env
+.env.*
+__pycache__/
+
+# Öğrenci numaraları ve özel yazışmalar içeren yerel referanslar
+docs/references/

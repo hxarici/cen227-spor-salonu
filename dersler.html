@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Spor salonumuzun derslerini ve branşlarını keşfedin.">
+    <link rel="icon" href="assets/images/pulsefit.png">
+    <title>Dersler ve Branşlar | PulseFit</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/data.js" defer></script>
+    <script src="assets/js/app.js" defer></script>
+    <script src="assets/js/dersler.js" defer></script>
+  </head>
+  <body data-page="dersler">
+    <a class="skip-link" href="#main">İçeriğe geç</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="dersler.html" aria-label="PulseFit ana sayfa">
+          <span class="brand-symbol">P<span class="brand-dot">.</span>
+          </span> PULSE<span>FIT</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">☰ <span>Menü</span>
+        </button>
+        <nav id="primary-nav" class="primary-nav" aria-label="Ana menü">
+          <a href="dersler.html" data-nav="dersler">Dersler</a>
+          <a href="egitmen.html" data-nav="egitmen">Eğitmenler</a>
+          <a href="program.html" data-nav="program">Ders Programı</a>
+          <a class="nav-cta" href="uyelik.html" data-nav="uyelik">Üye Ol ↗</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <h1>HAREKET<br>ETMEYE <em>BAŞLA.</em>
+            </h1>
+            <p>Hedefin ne olursa olsun, seni harekete geçirecek ders burada. Branşları keşfet, eğitmeninle tanış ve ritmini bul.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#branslar">Dersleri keşfet <span>↗</span>
+              </a>
+              <a class="button button-outline" href="program.html">Haftalık program →</a>
+            </div>
+          </div>
+          <div class="hero-photo">
+            <img src="assets/images/fitness.webp" alt="Fitness salonunda dambılla çalışan eğitmen">
+          </div>
+        </div>
+      </section>
+      <section id="branslar" class="section container">
+        <div class="section-top">
+          <div>
+            <h2>SANA UYGUN <em>BRANŞI</em> BUL.</h2>
+            <p>İlgi alanına ve seviyene göre bir ders seç.</p>
+          </div>
+          <div class="section-count">
+            <span id="course-count">6</span> BRANŞ</div>
+        </div>
+        <div class="filters">
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <span class="sr-only">Branş ara</span>
+            <input id="course-search" type="search" placeholder="Branş veya eğitmen ara…" autocomplete="off">
+          </label>
+          <label class="select-wrap">
+            <span class="sr-only">Seviye filtrele</span>
+            <select id="level-filter">
+              <option value="all">Tüm seviyeler</option>
+              <option value="Başlangıç">Başlangıç</option>
+              <option value="Orta">Orta</option>
+              <option value="İleri">İleri</option>
+              <option value="Tüm seviyeler">Her seviyeye uygun</option>
+            </select>
+          </label>
+        </div>
+        <div id="course-grid" class="course-grid" aria-live="polite"></div>
+        <p id="course-empty" class="empty-state" hidden>Aradığın kriterlere uygun branş bulunamadı.</p>
+      </section>
+      <section class="callout">
+        <div class="container callout-inner">
+          <div>
+            <h2>BUGÜN BAŞLA.<br>
+              <em>YARIN FARKI GÖR.</em>
+            </h2>
+          </div>
+          <a class="button button-light" href="uyelik.html">Üyelik başvurusu ↗</a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>© 2026 PulseFit · CEN227 eğitim projesi</span>
+        <span>Demo içerik · Gerçek bir spor salonu değildir.</span>
+      </div>
+    </footer>
+  </body>
+</html>
