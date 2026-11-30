@@ -32,9 +32,18 @@ Form uygulama verisi saklamaz veya göndermez. Demo sırasında örnek kişisel 
 - `assets/images/` yerel WebP fotoğraflarını ve site simgesini içerir.
 - `docs/` resmî ödevi, [proje planını](docs/PROJE_PLANI.md), [görev dağılımını](docs/GOREV_DAGILIMI.md) ve [test planını](docs/TEST_PLANI.md) içerir. Özel referans ekran görüntüleri yerel klasörde tutulur.
 
-## Ekip ve kalan işler
+## Sayfa sorumluları
 
-Hasan Arıcı dersleri, Yaşar Aslantaş üyelik formunu, Furkan Selim Gönc programı geliştirir. Şükrü Yeniçıktı entegrasyonu ve sunumu koordine eder, formu sunumda anlatır. Eğitmen profili Hasan ve Yaşar'ın ortak sorumluluğundadır. Nihai dağılımı ekip kesinleştirecektir.
+| Sayfa | Dosya | Geliştirme sorumlusu |
+|---|---|---|
+| Dersler ve Branşlar | [dersler.html](dersler.html) | Hasan Arıcı |
+| Eğitmen Profili | [egitmen.html](egitmen.html) | Hasan Arıcı ve Yaşar Aslantaş (ortak) |
+| Üyelik Başvuru Formu | [uyelik.html](uyelik.html) | Yaşar Aslantaş |
+| Haftalık Ders Programı | [program.html](program.html) | Furkan Selim Gönc |
+
+Ekip, Eğitmen Profili sayfasındaki nihai görev paylaşımını birlikte kesinleştirecektir.
+
+**Şükrü Yeniçıktı** dört sayfanın entegrasyonunu ve sunum hazırlığını koordine eder. Sunumda Yaşar'ın geliştirdiği üyelik formunu Şükrü anlatır.
 
 Teslim öncesinde ekibin içerik onayı, sunum provası ve GitHub bağlantısının teslimi kalır. Değişikliklerden sonra test planındaki senaryoları tekrarlayın.
 
