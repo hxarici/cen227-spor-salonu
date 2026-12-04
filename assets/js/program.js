@@ -6,6 +6,8 @@
   data.days.forEach((name,i)=>day.add(new Option(name,String(i))));
   data.courses.forEach(course=>branch.add(new Option(course.name,course.id)));
   if (getCourse(requestedBranch)) branch.value=requestedBranch;
+    const requestedDay = params.get('gun');
+  if (/^[0-6]$/.test(requestedDay)) day.value = requestedDay;
   const render = () => {
     const rows = sortedSchedule().filter(entry=>(day.value==='all'||String(entry.day)===day.value)&&(branch.value==='all'||entry.courseId===branch.value));
     body.replaceChildren(); $('#schedule-empty').hidden = rows.length>0;
