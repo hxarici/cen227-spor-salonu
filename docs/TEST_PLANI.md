@@ -18,3 +18,6 @@ README'deki yöntemlerden biriyle siteyi açın. Tarayıcı konsolunu ve Ağ pan
 | 320, 390, 768 ve 1366 piksel genişlikte dört sayfayı açın. | Sayfanın tamamında yatay taşma olmaz. Dar ekranda program tablosu kendi alanında kaydırılır. |
 | Mobil menüyü açıp bağlantı seçin. Tab ile form ve filtreleri gezin. | Menü kullanılabilir, odak görünür ve alan etiketleri okunabilir. |
 | Konsolu, yerel görsel isteklerini ve README çalıştırma adımını kontrol edin. | Sayfalar, betikler ve görseller yüklenir. JavaScript hatası görülmez. |
+| Yoga profilindeki bir seans kartını açın. | Programda kartın günü ve Yoga seçilir. Saat ve salon seansla eşleşir. |
+| Eğitmeni değiştirip tarayıcıda Geri düğmesine basın. | Adres, seçili eğitmen ve gösterilen profil birlikte geri döner. |
+| Profilde önce boş, sonra geçerli yorum ve deneme dersi talebi gönderin. | Boş alanlar işaretlenir. Geçerli yorum listeye eklenir, deneme talebinde seçilen seans için demo onayı görünür. |

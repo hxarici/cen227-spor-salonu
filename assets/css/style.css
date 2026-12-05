@@ -282,6 +282,8 @@ select option { background:white; }
 .profile-empty p{color:var(--muted);max-width:480px}
 
 @media(max-width:950px){
+  .profile-top{flex-direction:column}
+  .trainer-profile{min-width:0}
   .profile-stats{grid-template-columns:repeat(2,1fr)}
   .profile-body{grid-template-columns:1fr}
 }

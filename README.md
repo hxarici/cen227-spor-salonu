@@ -17,7 +17,7 @@ python -m http.server 5500 --bind 127.0.0.1
 | Sayfa | Kullanıcı ne yapabilir? |
 |---|---|
 | `dersler.html` | Branş veya eğitmen adıyla arar, seviyeye göre süzer ve karttan eğitmene geçer. |
-| `egitmen.html?brans=yoga` | Yoga eğitmeninin profilini ve haftalık seanslarını görür. Branş seçimini başvuruya veya programa taşır. |
+| `egitmen.html?brans=yoga` | Yoga eğitmeninin profilini ve haftalık seanslarını görür. Seans kartı programda gün ve branşı birlikte seçer. Yorum ve deneme dersi formları tarayıcıda demo olarak çalışır. |
 | `uyelik.html?brans=yoga` | Seçili branşla açılan formu doldurur. Hatalar alanların yanında gösterilir. Geçerli girdiler tarayıcıda demo onayı üretir. |
 | `program.html` | Tüm seansları gün ve saat sırasıyla görür. Gün ve branşı birlikte filtreleyebilir ve ilgili eğitmene geçebilir. |
 
@@ -45,17 +45,11 @@ Form uygulama verisi saklamaz veya göndermez. Demo sırasında örnek kişisel 
 
 Teslim öncesinde ekibin içerik onayı, sunum provası ve GitHub bağlantısının teslimi kalır. Değişikliklerden sonra test planındaki senaryoları tekrarlayın.
 
-## GitHub'a ilk yükleme
-
-GitHub'da boş bir repository oluşturun. Aşağıdaki komutları proje klasöründe çalıştırın. Adresteki KULLANICI_ADI bölümünü repository sahibinin hesabıyla değiştirin.
+## Projeyi GitHub’dan alma
 
 ```sh
-git init -b main
-git add .
-git status --short
-git commit -m "PulseFit dört sayfalı demo ve ekip dokümantasyonu"
-git remote add origin https://github.com/KULLANICI_ADI/cen227-spor-salonu.git
-git push -u origin main
+git clone https://github.com/hxarici/cen227-spor-salonu.git
+cd cen227-spor-salonu
 ```
 
 ## Ekip geliştirme düzeni
@@ -65,11 +59,11 @@ Her üye kendi klonunda güncel main üzerinden görev dalı açar. Hasan için 
 ```sh
 git switch main
 git pull --ff-only
-git switch -c feature/dersler-hasan
+git switch -c feature/dersler-guncelleme
 # Değişikliği yapın ve ilgili testleri çalıştırın.
 git add dersler.html assets/js/dersler.js
 git commit -m "Branş listesini güncelle"
-git push -u origin feature/dersler-hasan
+git push -u origin feature/dersler-guncelleme
 ```
 
 Diğer işlerde `feature/uyelik-yasar`, `feature/program-furkan` ve `feature/egitmen` dallarını kullanın. GitHub'da **Compare & pull request** ile hedefi main seçin. PR açıklamasına değişen davranışı ve denenen senaryoları yazın. Bir ekip arkadaşı kodu ve sayfalar arası akışı kontrol ettikten sonra **Merge pull request** ile birleştirin. Sonraki işe başlamadan önce yerel main dalını güncelleyin.
