@@ -21,6 +21,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .primary-nav{display:flex;gap:32px;align-items:center;font-size:13px;font-weight:700}
 .primary-nav a{color:#bbc0c9;transition:color .2s}
 .primary-nav a.active,.primary-nav a:hover{color:var(--accent)}
+.primary-nav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .3em; }
 .primary-nav .nav-cta{padding:13px 19px;border-radius:7px;background:var(--accent);color:#15171a}
 .primary-nav .nav-cta:hover,.primary-nav .nav-cta.active{color:#15171a;background:#e7ff9f}
 .menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:7px;color:var(--ink);padding:8px 11px}
@@ -68,7 +69,7 @@ h1 em,h2 em{font-style:normal;color:var(--accent)}
 .filters select{min-width:180px;cursor:pointer}
 .filters select option,.field select option{color:#111}
 .course-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px}
-.course-card{border:1px solid var(--line);background:var(--surface);border-radius:10px;overflow:hidden;transition:transform .2s,border-color .2s}
+.course-card{display:flex;flex-direction:column;border:1px solid var(--line);background:var(--surface);border-radius:3px;overflow:hidden;transition:transform .2s,border-color .2s}
 .course-card:hover{transform:translateY(-4px);border-color:#8eaa59}
 
 
@@ -80,13 +81,22 @@ h1 em,h2 em{font-style:normal;color:var(--accent)}
 
 
 
-.course-content{padding:23px}
+.course-content{padding:20px;display:flex;flex:1;flex-direction:column}
 .course-category{color:var(--accent);font-size:10px;font-weight:800;letter-spacing:.18em}
 .course-content h3{font:800 38px/.95 var(--display);margin:8px 0 13px}
-.course-content p{color:var(--muted);font-size:13px;min-height:65px;line-height:1.6}
-.course-meta{display:flex;flex-wrap:wrap;gap:12px;color:#c1c5cf;font-size:11px;border-top:1px solid var(--line);padding-top:16px}
+.course-content p{color:var(--muted);font-size:1rem;line-height:1.5;margin:0 0 20px}
+.course-meta {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  border-block: 1px solid var(--line);
+  padding-block: 12px;
+  margin: auto 0 0;
+}
+.course-meta dt { color: var(--muted); font-size: .875rem; }
+.course-meta dd { margin: 2px 0 0; font-weight: 700; }
+.course-bottom .table-link { font-size: .875rem; text-decoration: underline; text-underline-offset: 3px; }
 .course-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:18px;gap:12px}
-.course-trainer{font-size:12px;font-weight:700}
+.course-trainer{font-size:.9375rem;font-weight:700}
 
 .empty-state{padding:30px;text-align:center;border:1px dashed var(--line);color:var(--muted)}
 .callout{padding:63px 0;background:var(--accent);color:#12151a}
@@ -205,7 +215,7 @@ tr:hover td{background:#ffffff05}
 
 .hero-photo img { display:block; width:100%; height:clamp(250px,32vw,430px); object-fit:cover; border-radius:10px; }
 
-.course-photo { width:100%; aspect-ratio:2/1; display:block; object-fit:cover; }
+.course-photo { width:100%; height:auto; aspect-ratio:auto 4/3; display:block; }
 
 .profile-avatar { object-fit:cover; object-position:center; }
 
@@ -318,3 +328,39 @@ select option { background:white; }
 .star-input label:hover,.star-input label:hover~label,.star-input input:checked~label{color:var(--accent)}
 .star-input input:focus-visible+label{outline:3px solid var(--accent);outline-offset:2px}
 .review-form .button{width:100%}
+@media (max-width: 700px) {
+  #branslar .section-top {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  #branslar .section-count {
+    display: block;
+  }
+}
+
+/* Ders rehberinin kapak düzeni */
+.hero {
+  background: #171a1e;
+  padding-block: clamp(24px, 4vw, 58px);
+  border-bottom: 1px solid var(--line);
+}
+.hero h1 {
+  font-size: clamp(3.75rem, 7.2vw, 6rem);
+  text-transform: none;
+  margin-block: 0 16px;
+}
+.hero h1 em {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: -0.055em;
+}
+.hero-actions { margin: 22px 0 0; }
+.hero-photo img { border-radius: 2px; }
+#branslar { padding-top: clamp(32px, 4vw, 56px); }
+#branslar h2 { text-transform: none; }
+@media (max-width: 700px) {
+  .hero-grid { gap: 20px; }
+  .hero-photo img { height: clamp(150px, 42vw, 240px); object-position: center top; }
+}
