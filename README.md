@@ -34,12 +34,12 @@ Form uygulama verisi saklamaz veya göndermez. Demo sırasında örnek kişisel 
 
 ## Sayfa sorumluları
 
-| Sayfa | Dosya | Geliştirme sorumlusu |
-|---|---|---|
-| Dersler ve Branşlar | [dersler.html](dersler.html) | Hasan Arıcı |
-| Eğitmen Profili | [egitmen.html](egitmen.html) | Şükrü Yeniçıktı |
-| Üyelik Başvuru Formu | [uyelik.html](uyelik.html) | Yaşar Aslantaş |
-| Haftalık Ders Programı | [program.html](program.html) | Furkan Selim Gönc |
+| Sayfa | Dosya | Geliştirme sorumlusu | Öğrenci numarası |
+|---|---|---|---|
+| Dersler ve Branşlar | [dersler.html](dersler.html) | Hasan Arıcı | 2023555008 |
+| Eğitmen Profili | [egitmen.html](egitmen.html) | Şükrü Yeniçıktı | 2023555084 |
+| Üyelik Başvuru Formu | [uyelik.html](uyelik.html) | Yaşar Aslantaş | 2023555012 |
+| Haftalık Ders Programı | [program.html](program.html) | Furkan Selim Gönç | 2023555043 |
 
 **Şükrü Yeniçıktı** dört sayfanın entegrasyonunu ve sunum hazırlığını koordine eder. Sunumda Yaşar'ın geliştirdiği üyelik formunu Şükrü anlatır.
 
