@@ -1,6 +1,6 @@
 # PulseFit | CEN227 Internet Programming
 
-Çukurova Üniversitesi ara sınav projesi. PulseFit, bir spor salonunun ders seçimi ve üyelik başvuru akışını HTML5, CSS ve JavaScript ile gösterir. Altı branş, altı eğitmen ve 14 haftalık seans örnek veridir. Fotoğraflar eğitim projesi için üretilmiştir.
+PulseFit, Çukurova Üniversitesi CEN227 dersi için hazırlanmış bir spor salonu sitesidir. HTML, CSS ve JavaScript kullanır. Haftalık programda altı branş, altı eğitmen ve toplam 14 örnek ders vardır.
 
 ## Çalıştırma
 
@@ -18,10 +18,10 @@ python -m http.server 5500 --bind 127.0.0.1
 |---|---|
 | `dersler.html` | Branş veya eğitmen adıyla arar, seviyeye göre süzer ve karttan eğitmene geçer. |
 | `egitmen.html?brans=yoga` | Yoga eğitmeninin profilini ve haftalık seanslarını görür. Seans kartı programda gün ve branşı birlikte seçer. Yorum ve deneme dersi formları tarayıcıda demo olarak çalışır. |
-| `uyelik.html?brans=yoga` | Seçili branşla açılan formu doldurur. Hatalar alanların yanında gösterilir. Geçerli girdiler tarayıcıda demo onayı üretir. |
+| `uyelik.html?brans=yoga` | Seçili branşla açılan formu doldurur. Hatalar alanların yanında gösterilir. Bilgiler doğruysa ekranda onay mesajı görünür. |
 | `program.html` | Tüm seansları gün ve saat sırasıyla görür. Gün ve branşı birlikte filtreleyebilir ve ilgili eğitmene geçebilir. |
 
-Form uygulama verisi saklamaz veya göndermez. Demo sırasında örnek kişisel bilgiler kullanın.
+Üyelik formunu örnek bilgilerle deneyebilirsiniz. Bilgiler kaydedilmez veya gönderilmez.
 
 ## Dosya düzeni
 
@@ -30,7 +30,7 @@ Form uygulama verisi saklamaz veya göndermez. Demo sırasında örnek kişisel 
 - `assets/js/data.js` branşları, eğitmenleri ve seansları tutar. Yeni branşın benzersiz kimliğini, eğitmenini ve yerel görselini burada tanımlayın. Seansın eğitmen kimliği branşın eğitmeniyle eşleşmelidir.
 - `assets/js/app.js` gezinmeyi ve ortak veri yardımcılarını içerir. Dört sayfanın davranışı aynı adlı dört JavaScript dosyasındadır.
 - `assets/images/` yerel WebP fotoğraflarını ve site simgesini içerir.
-- `docs/` resmî ödevi, [proje planını](docs/PROJE_PLANI.md), [görev dağılımını](docs/GOREV_DAGILIMI.md) ve [test planını](docs/TEST_PLANI.md) içerir. Özel referans ekran görüntüleri yerel klasörde tutulur.
+- `docs/` resmî ödevi, [proje planını](docs/PROJE_PLANI.md), [görev dağılımını](docs/GOREV_DAGILIMI.md) ve [test planını](docs/TEST_PLANI.md) içerir.
 
 ## Sayfa sorumluları
 
@@ -43,7 +43,7 @@ Form uygulama verisi saklamaz veya göndermez. Demo sırasında örnek kişisel 
 
 **Şükrü Yeniçıktı** dört sayfanın entegrasyonunu ve sunum hazırlığını koordine eder. Sunumda Yaşar'ın geliştirdiği üyelik formunu Şükrü anlatır.
 
-Teslim öncesinde ekibin içerik onayı, sunum provası ve GitHub bağlantısının teslimi kalır. Değişikliklerden sonra test planındaki senaryoları tekrarlayın.
+Sayfalarda değişiklik yaptıktan sonra [test planındaki adımları](docs/TEST_PLANI.md) uygulayın.
 
 ## Projeyi GitHub’dan alma
 
