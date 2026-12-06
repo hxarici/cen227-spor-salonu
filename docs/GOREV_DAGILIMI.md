@@ -7,5 +7,3 @@
 | Furkan Selim Gönc | Haftalık Ders Programı | Sıralı seanslar, saat aralığı, salon ve eğitmen, birleşik filtreler ve mobil tablo. |
 | Şükrü Yeniçıktı | Entegrasyon, koordinasyon ve sunum | PR incelemeleri, uçtan uca prova, GitHub teslimi ve üyelik formunun sunumda anlatılması. |
 | Şükrü Yeniçıktı | Eğitmen Profili | Doğru profil ve dersler, geçersiz kimlikte kurtarma bağlantısı, forma ve programa aynı branşla geçiş. |
-
-Bu dağılım proje sahibinin yazılı yönergesine dayanır. Yerel WhatsApp görseli toplantı ertelemesini içerir.

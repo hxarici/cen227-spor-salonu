@@ -19,14 +19,14 @@
     const email = $('#email').value.trim(), phoneDigits = $('#phone').value.replace(/[\s()-]/g,'');
     if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {error('email','Geçerli bir e-posta giriniz.'); valid=false;}
     if ($('#phone').value.trim() && !/^(?:\+?90|0)?5\d{9}$/.test(phoneDigits)) {error('phone','Geçerli bir Türkiye cep telefonu giriniz.');valid=false;}
-    const nameRule = /^\p{L}[\p{L}\s'’-]*\p{L}$/u;
-   for (const [id, label] of [['first-name', 'Ad'], ['last-name', 'Soyad']]) {
-   const value = $('#' + id).value.trim();
-   if (value && !nameRule.test(value)) {
-    error(id, `${label} en az 2 harf içermeli ve rakam barındırmamalı.`);
-    valid = false;
-  }
-}
+    const nameRule = /^\p{L}+(?:[ '’-]\p{L}+)*$/u;
+    for (const [id, label] of [['first-name', 'Ad'], ['last-name', 'Soyad']]) {
+      const value = $('#' + id).value.trim().normalize('NFC');
+      if (value && ([...value].length < 2 || !nameRule.test(value))) {
+        error(id, `${label} en az iki harften oluşmalı. Kelimeleri tek boşluk, tire veya kesmeyle ayırabilirsiniz.`);
+        valid = false;
+      }
+    }
     const age = $('#age');
     if (age.validity.badInput || (age.value && !age.validity.valid)) {
       error('age', '1 ile 120 arasında bir tam sayı giriniz.');
